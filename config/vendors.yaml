@@ -1,0 +1,86 @@
+# Cloud AI Vendors to Track
+# Format: name, blog_url, rss_feed, github_org (optional)
+
+hyperscalers:
+  google_vertex_ai:
+    name: "Google Vertex AI"
+    company: "Google Cloud"
+    url: "https://cloud.google.com/vertex-ai"
+    blog_url: "https://cloud.google.com/blog/products/ai-machine-learning"
+    rss_feed: "https://cloud.google.com/blog/products/ai-machine-learning/rss"
+    docs_url: "https://cloud.google.com/vertex-ai/docs"
+    keywords: ["vertex ai", "gemini", "palm", "model garden", "vertex ai agent builder"]
+
+  aws_bedrock:
+    name: "AWS Bedrock"
+    company: "Amazon Web Services"
+    url: "https://aws.amazon.com/bedrock"
+    blog_url: "https://aws.amazon.com/blogs/aws/category/artificial-intelligence"
+    rss_feed: "https://aws.amazon.com/blogs/aws/category/artificial-intelligence/feed/"
+    docs_url: "https://docs.aws.amazon.com/bedrock"
+    keywords: ["bedrock", "sagemaker", "aws ai", "titan", "claude bedrock"]
+
+  azure_ai_studio:
+    name: "Azure AI Studio"
+    company: "Microsoft Azure"
+    url: "https://azure.microsoft.com/en-us/products/ai-studio"
+    blog_url: "https://azure.microsoft.com/en-us/blog/tag/azure-ai"
+    rss_feed: "https://azure.microsoft.com/en-us/blog/tag/azure-ai/feed/"
+    docs_url: "https://learn.microsoft.com/en-us/azure/ai-studio"
+    keywords: ["azure ai", "azure openai", "copilot studio", "azure ml"]
+
+ai_native:
+  openai:
+    name: "OpenAI"
+    company: "OpenAI"
+    url: "https://platform.openai.com"
+    blog_url: "https://openai.com/blog"
+    rss_feed: "https://openai.com/blog/rss.xml"
+    docs_url: "https://platform.openai.com/docs"
+    keywords: ["gpt-4", "gpt-5", "chatgpt", "openai api", "dall-e"]
+
+  anthropic:
+    name: "Anthropic Claude"
+    company: "Anthropic"
+    url: "https://www.anthropic.com"
+    blog_url: "https://www.anthropic.com/news"
+    rss_feed: "https://www.anthropic.com/news/rss.xml"
+    docs_url: "https://docs.anthropic.com"
+    keywords: ["claude", "opus", "sonnet", "haiku", "constitutional ai"]
+
+  cohere:
+    name: "Cohere"
+    company: "Cohere"
+    url: "https://cohere.com"
+    blog_url: "https://cohere.com/blog"
+    rss_feed: "https://cohere.com/blog/rss.xml"
+    docs_url: "https://docs.cohere.com"
+    keywords: ["command", "embed", "rerank", "cohere api"]
+
+startups:
+  langchain:
+    name: "LangChain"
+    company: "LangChain Inc"
+    url: "https://www.langchain.com"
+    blog_url: "https://blog.langchain.dev"
+    github_org: "langchain-ai"
+    github_repo: "langchain-ai/langchain"
+    keywords: ["langchain", "langsmith", "langserve", "langgraph"]
+
+  wandb:
+    name: "Weights & Biases"
+    company: "Weights & Biases"
+    url: "https://wandb.ai"
+    blog_url: "https://wandb.ai/site/blog"
+    github_org: "wandb"
+    github_repo: "wandb/wandb"
+    keywords: ["wandb", "mlops", "experiment tracking"]
+
+  huggingface:
+    name: "Hugging Face"
+    company: "Hugging Face"
+    url: "https://huggingface.co"
+    blog_url: "https://huggingface.co/blog"
+    github_org: "huggingface"
+    github_repo: "huggingface/transformers"
+    keywords: ["transformers", "diffusers", "inference endpoints", "spaces"]

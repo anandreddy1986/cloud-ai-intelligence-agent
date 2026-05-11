@@ -1,0 +1,61 @@
+# Environment and secrets
+.env
+.env_email
+.env.*
+*.key
+*.pem
+credentials.json
+service-account-key.json
+
+# API keys and credentials
+config/email_config.json
+
+# Keep template files (these ARE committed)
+!.env.example
+!.env_email.example
+!config/email_config.json.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# Data directories
+data/raw/
+data/processed/
+data/repos/
+data/archive/
+
+# Outputs
+outputs/
+weekly_reports/
+*.pdf
+*.pptx
+
+# Logs
+logs/
+*.log
+
+# Database
+database/
+*.db
+*.sqlite3
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude
+.claude/

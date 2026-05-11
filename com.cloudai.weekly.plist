@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.cloudai.weekly</string>
+
+    <key>ProgramArguments</key>
+    <array>
+        <string>/usr/bin/python3</string>
+        <string>/Users/anareddy/Desktop/Cloud_AI_Product_Manager/weekly_report_mock.py</string>
+    </array>
+
+    <key>WorkingDirectory</key>
+    <string>/Users/anareddy/Desktop/Cloud_AI_Product_Manager</string>
+
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>ANTHROPIC_VERTEX_PROJECT_ID</key>
+        <string>itpc-gcp-core-pe-eng-claude</string>
+        <key>GOOGLE_CLOUD_PROJECT</key>
+        <string>itpc-gcp-core-pe-eng-claude</string>
+        <key>GOOGLE_CLOUD_REGION</key>
+        <string>us-east5</string>
+        <key>PATH</key>
+        <string>/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+    </dict>
+
+    <key>StartCalendarInterval</key>
+    <dict>
+        <key>Weekday</key>
+        <integer>5</integer>  <!-- Friday -->
+        <key>Hour</key>
+        <integer>14</integer>  <!-- 2 PM -->
+        <key>Minute</key>
+        <integer>0</integer>
+    </dict>
+
+    <key>StandardOutPath</key>
+    <string>/Users/anareddy/Desktop/Cloud_AI_Product_Manager/logs/weekly_report.log</string>
+
+    <key>StandardErrorPath</key>
+    <string>/Users/anareddy/Desktop/Cloud_AI_Product_Manager/logs/weekly_report_error.log</string>
+
+    <key>RunAtLoad</key>
+    <false/>
+</dict>
+</plist>
